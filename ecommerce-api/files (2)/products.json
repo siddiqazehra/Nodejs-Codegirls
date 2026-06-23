@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 85000,
+    "stock": 8,
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Phone",
+    "price": 45000,
+    "stock": 24,
+    "category": "Electronics"
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "price": 8000,
+    "stock": 50,
+    "category": "Accessories"
+  },
+  {
+    "id": 4,
+    "name": "Shoes",
+    "price": 5000,
+    "stock": 30,
+    "category": "Fashion"
+  }
+]

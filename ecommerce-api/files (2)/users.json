@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Siddiqa",
+    "email": "siddiqa@gmail.com",
+    "city": "Karachi"
+  },
+  {
+    "id": 2,
+    "name": "Ali",
+    "email": "ali@gmail.com",
+    "city": "Lahore"
+  },
+  {
+    "id": 3,
+    "name": "Sara",
+    "email": "sara@gmail.com",
+    "city": "Islamabad"
+  },
+  {
+    "id": 4,
+    "name": "aliya",
+    "email": "aliya@gmail.com",
+    "city": "indonesia"
+  },
+  {
+    "id": 5,
+    "name": "Ahmed",
+    "email": "ahmed@gmail.com",
+    "city": "Karachi"
+  },
+  {
+    "id": 6,
+    "name": "Ali",
+    "email": "ali@gmail.com",
+    "city": "islamabad"
+  }
+]
